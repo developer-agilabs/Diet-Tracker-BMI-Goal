@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean leaf + shield emblem representing healthy nutrition + local privacy -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,24 C36,28 29,44 33,62 C36,76 46,83 54,84 C62,83 72,76 75,62 C79,44 72,28 54,24 Z" />
+    <path
+        android:fillColor="#0D9488"
+        android:pathData="M54,35 C45,42 41,53 44,64 C47,71 54,73 54,73 C54,73 61,71 64,64 C67,53 63,42 54,35 Z" />
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M54,42 L54,68"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M54,53 L60,48 M54,60 L48,54"
+        android:strokeWidth="2.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

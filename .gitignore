@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine config
+local.properties
+
+# Keystores & Play Store signing secrets (NEVER commit!)
+*.jks
+*.keystore
+*.p12
+*.pepk
+play-store-service-account*.json
+google-services.json
+keystore.properties
+
+# Compiled artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Raw downloaded public datasets (reproducible via data_pipeline/build_food_db.py)
+# NOTE: app/src/main/assets/food_database.db IS intentionally tracked for reproducible builds & CI.
+data_pipeline/raw/
+__pycache__/
+*.pyc
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+*.log
