@@ -1,4 +1,4 @@
-package com.nutrilocal.app
+package com.developer.agilabs.nutrilocal.app
 
 import android.Manifest
 import android.os.Build
@@ -42,15 +42,15 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
-import com.nutrilocal.app.model.MealType
-import com.nutrilocal.app.ui.MainViewModel
-import com.nutrilocal.app.ui.screens.FoodSearchScreen
-import com.nutrilocal.app.ui.screens.NutrientsScreen
-import com.nutrilocal.app.ui.screens.OnboardingScreen
-import com.nutrilocal.app.ui.screens.ProfileScreen
-import com.nutrilocal.app.ui.screens.ProgressScreen
-import com.nutrilocal.app.ui.screens.TodayScreen
-import com.nutrilocal.app.ui.theme.NutriLocalTheme
+import com.developer.agilabs.nutrilocal.app.model.MealType
+import com.developer.agilabs.nutrilocal.app.ui.MainViewModel
+import com.developer.agilabs.nutrilocal.app.ui.screens.FoodSearchScreen
+import com.developer.agilabs.nutrilocal.app.ui.screens.NutrientsScreen
+import com.developer.agilabs.nutrilocal.app.ui.screens.OnboardingScreen
+import com.developer.agilabs.nutrilocal.app.ui.screens.ProfileScreen
+import com.developer.agilabs.nutrilocal.app.ui.screens.ProgressScreen
+import com.developer.agilabs.nutrilocal.app.ui.screens.TodayScreen
+import com.developer.agilabs.nutrilocal.app.ui.theme.NutriLocalTheme
 import kotlinx.coroutines.launch
 import java.time.LocalDate
 import java.time.LocalTime

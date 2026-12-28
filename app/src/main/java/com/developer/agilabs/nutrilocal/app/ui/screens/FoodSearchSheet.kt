@@ -1,4 +1,4 @@
-package com.nutrilocal.app.ui.screens
+package com.developer.agilabs.nutrilocal.app.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -64,16 +64,16 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import com.nutrilocal.app.domain.HealthCalculator
-import com.nutrilocal.app.model.FoodFilter
-import com.nutrilocal.app.model.FoodItem
-import com.nutrilocal.app.model.FoodPortion
-import com.nutrilocal.app.model.Gender
-import com.nutrilocal.app.model.MealType
-import com.nutrilocal.app.ui.AppUiState
-import com.nutrilocal.app.ui.theme.CarbsAmber
-import com.nutrilocal.app.ui.theme.FatRose
-import com.nutrilocal.app.ui.theme.ProteinBlue
+import com.developer.agilabs.nutrilocal.app.domain.HealthCalculator
+import com.developer.agilabs.nutrilocal.app.model.FoodFilter
+import com.developer.agilabs.nutrilocal.app.model.FoodItem
+import com.developer.agilabs.nutrilocal.app.model.FoodPortion
+import com.developer.agilabs.nutrilocal.app.model.Gender
+import com.developer.agilabs.nutrilocal.app.model.MealType
+import com.developer.agilabs.nutrilocal.app.ui.AppUiState
+import com.developer.agilabs.nutrilocal.app.ui.theme.CarbsAmber
+import com.developer.agilabs.nutrilocal.app.ui.theme.FatRose
+import com.developer.agilabs.nutrilocal.app.ui.theme.ProteinBlue
 import kotlin.math.roundToInt
 
 @OptIn(ExperimentalMaterial3Api::class)

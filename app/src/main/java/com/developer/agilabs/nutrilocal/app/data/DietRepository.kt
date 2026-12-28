@@ -1,17 +1,17 @@
-package com.nutrilocal.app.data
+package com.developer.agilabs.nutrilocal.app.data
 
 import android.content.Context
-import com.nutrilocal.app.model.ActivityEntry
-import com.nutrilocal.app.model.DailyCaloriePoint
-import com.nutrilocal.app.model.DailyStepPoint
-import com.nutrilocal.app.model.DatabaseMeta
-import com.nutrilocal.app.model.FoodFilter
-import com.nutrilocal.app.model.FoodItem
-import com.nutrilocal.app.model.MealEntry
-import com.nutrilocal.app.model.MealType
-import com.nutrilocal.app.model.StepLog
-import com.nutrilocal.app.model.UserProfile
-import com.nutrilocal.app.model.WeightLog
+import com.developer.agilabs.nutrilocal.app.model.ActivityEntry
+import com.developer.agilabs.nutrilocal.app.model.DailyCaloriePoint
+import com.developer.agilabs.nutrilocal.app.model.DailyStepPoint
+import com.developer.agilabs.nutrilocal.app.model.DatabaseMeta
+import com.developer.agilabs.nutrilocal.app.model.FoodFilter
+import com.developer.agilabs.nutrilocal.app.model.FoodItem
+import com.developer.agilabs.nutrilocal.app.model.MealEntry
+import com.developer.agilabs.nutrilocal.app.model.MealType
+import com.developer.agilabs.nutrilocal.app.model.StepLog
+import com.developer.agilabs.nutrilocal.app.model.UserProfile
+import com.developer.agilabs.nutrilocal.app.model.WeightLog
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

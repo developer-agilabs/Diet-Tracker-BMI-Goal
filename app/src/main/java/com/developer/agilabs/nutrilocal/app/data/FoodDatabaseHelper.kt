@@ -1,13 +1,13 @@
-package com.nutrilocal.app.data
+package com.developer.agilabs.nutrilocal.app.data
 
 import android.content.Context
 import android.database.Cursor
 import android.database.sqlite.SQLiteDatabase
-import com.nutrilocal.app.model.DatabaseMeta
-import com.nutrilocal.app.model.FoodFilter
-import com.nutrilocal.app.model.FoodItem
-import com.nutrilocal.app.model.FoodPortion
-import com.nutrilocal.app.model.NutrientTotals
+import com.developer.agilabs.nutrilocal.app.model.DatabaseMeta
+import com.developer.agilabs.nutrilocal.app.model.FoodFilter
+import com.developer.agilabs.nutrilocal.app.model.FoodItem
+import com.developer.agilabs.nutrilocal.app.model.FoodPortion
+import com.developer.agilabs.nutrilocal.app.model.NutrientTotals
 import java.io.FileOutputStream
 
 /**

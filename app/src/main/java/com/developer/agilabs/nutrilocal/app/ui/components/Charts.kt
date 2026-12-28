@@ -1,4 +1,4 @@
-package com.nutrilocal.app.ui.components
+package com.developer.agilabs.nutrilocal.app.ui.components
 
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
@@ -35,14 +35,14 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.nutrilocal.app.model.DailyCaloriePoint
-import com.nutrilocal.app.model.DailyStepPoint
-import com.nutrilocal.app.model.WeightLog
-import com.nutrilocal.app.ui.theme.BmiHealthy
-import com.nutrilocal.app.ui.theme.BmiObese
-import com.nutrilocal.app.ui.theme.BmiOverweight
-import com.nutrilocal.app.ui.theme.BmiUnderweight
-import com.nutrilocal.app.ui.theme.CoralAccent
+import com.developer.agilabs.nutrilocal.app.model.DailyCaloriePoint
+import com.developer.agilabs.nutrilocal.app.model.DailyStepPoint
+import com.developer.agilabs.nutrilocal.app.model.WeightLog
+import com.developer.agilabs.nutrilocal.app.ui.theme.BmiHealthy
+import com.developer.agilabs.nutrilocal.app.ui.theme.BmiObese
+import com.developer.agilabs.nutrilocal.app.ui.theme.BmiOverweight
+import com.developer.agilabs.nutrilocal.app.ui.theme.BmiUnderweight
+import com.developer.agilabs.nutrilocal.app.ui.theme.CoralAccent
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import kotlin.math.PI

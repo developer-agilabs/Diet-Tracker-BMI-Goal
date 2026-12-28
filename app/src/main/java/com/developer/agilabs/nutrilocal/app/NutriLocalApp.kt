@@ -1,7 +1,7 @@
-package com.nutrilocal.app
+package com.developer.agilabs.nutrilocal.app
 
 import android.app.Application
-import com.nutrilocal.app.data.DietRepository
+import com.developer.agilabs.nutrilocal.app.data.DietRepository
 
 class NutriLocalApp : Application() {
     lateinit var repository: DietRepository

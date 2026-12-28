@@ -1,4 +1,4 @@
-package com.nutrilocal.app.ui.screens
+package com.developer.agilabs.nutrilocal.app.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -53,10 +53,10 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.nutrilocal.app.model.ActivityLevel
-import com.nutrilocal.app.model.Gender
-import com.nutrilocal.app.model.UserProfile
-import com.nutrilocal.app.ui.AppUiState
+import com.developer.agilabs.nutrilocal.app.model.ActivityLevel
+import com.developer.agilabs.nutrilocal.app.model.Gender
+import com.developer.agilabs.nutrilocal.app.model.UserProfile
+import com.developer.agilabs.nutrilocal.app.ui.AppUiState
 import kotlin.math.roundToInt
 
 @Composable

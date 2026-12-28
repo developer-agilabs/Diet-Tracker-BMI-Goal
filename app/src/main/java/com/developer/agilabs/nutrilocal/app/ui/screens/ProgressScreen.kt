@@ -1,4 +1,4 @@
-package com.nutrilocal.app.ui.screens
+package com.developer.agilabs.nutrilocal.app.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -44,12 +44,12 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.nutrilocal.app.domain.HealthCalculator
-import com.nutrilocal.app.ui.AppUiState
-import com.nutrilocal.app.ui.components.BmiGauge
-import com.nutrilocal.app.ui.components.CalorieAdherenceChart
-import com.nutrilocal.app.ui.components.StepsBarChart
-import com.nutrilocal.app.ui.components.WeightTrendChart
+import com.developer.agilabs.nutrilocal.app.domain.HealthCalculator
+import com.developer.agilabs.nutrilocal.app.ui.AppUiState
+import com.developer.agilabs.nutrilocal.app.ui.components.BmiGauge
+import com.developer.agilabs.nutrilocal.app.ui.components.CalorieAdherenceChart
+import com.developer.agilabs.nutrilocal.app.ui.components.StepsBarChart
+import com.developer.agilabs.nutrilocal.app.ui.components.WeightTrendChart
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import kotlin.math.abs

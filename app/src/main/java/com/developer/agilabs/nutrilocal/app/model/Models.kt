@@ -1,4 +1,4 @@
-package com.nutrilocal.app.model
+package com.developer.agilabs.nutrilocal.app.model
 
 enum class Gender(val label: String) {
     MALE("Male"),

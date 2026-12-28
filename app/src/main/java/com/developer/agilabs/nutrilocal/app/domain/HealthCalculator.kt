@@ -1,12 +1,12 @@
-package com.nutrilocal.app.domain
+package com.developer.agilabs.nutrilocal.app.domain
 
-import com.nutrilocal.app.model.ActivityPreset
-import com.nutrilocal.app.model.Gender
-import com.nutrilocal.app.model.HealthyGoalPlan
-import com.nutrilocal.app.model.NutrientGroup
-import com.nutrilocal.app.model.NutrientTarget
-import com.nutrilocal.app.model.NutrientTotals
-import com.nutrilocal.app.model.UserProfile
+import com.developer.agilabs.nutrilocal.app.model.ActivityPreset
+import com.developer.agilabs.nutrilocal.app.model.Gender
+import com.developer.agilabs.nutrilocal.app.model.HealthyGoalPlan
+import com.developer.agilabs.nutrilocal.app.model.NutrientGroup
+import com.developer.agilabs.nutrilocal.app.model.NutrientTarget
+import com.developer.agilabs.nutrilocal.app.model.NutrientTotals
+import com.developer.agilabs.nutrilocal.app.model.UserProfile
 import kotlin.math.abs
 import kotlin.math.max
 import kotlin.math.min

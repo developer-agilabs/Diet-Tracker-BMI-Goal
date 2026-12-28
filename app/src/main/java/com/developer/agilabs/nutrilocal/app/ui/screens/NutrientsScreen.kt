@@ -1,4 +1,4 @@
-package com.nutrilocal.app.ui.screens
+package com.developer.agilabs.nutrilocal.app.ui.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -24,15 +24,15 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import com.nutrilocal.app.domain.HealthCalculator
-import com.nutrilocal.app.model.NutrientGroup
-import com.nutrilocal.app.model.NutrientTarget
-import com.nutrilocal.app.ui.AppUiState
-import com.nutrilocal.app.ui.theme.BmiHealthy
-import com.nutrilocal.app.ui.theme.CarbsAmber
-import com.nutrilocal.app.ui.theme.CoralAccent
-import com.nutrilocal.app.ui.theme.FatRose
-import com.nutrilocal.app.ui.theme.ProteinBlue
+import com.developer.agilabs.nutrilocal.app.domain.HealthCalculator
+import com.developer.agilabs.nutrilocal.app.model.NutrientGroup
+import com.developer.agilabs.nutrilocal.app.model.NutrientTarget
+import com.developer.agilabs.nutrilocal.app.ui.AppUiState
+import com.developer.agilabs.nutrilocal.app.ui.theme.BmiHealthy
+import com.developer.agilabs.nutrilocal.app.ui.theme.CarbsAmber
+import com.developer.agilabs.nutrilocal.app.ui.theme.CoralAccent
+import com.developer.agilabs.nutrilocal.app.ui.theme.FatRose
+import com.developer.agilabs.nutrilocal.app.ui.theme.ProteinBlue
 import kotlin.math.max
 import kotlin.math.roundToInt
 

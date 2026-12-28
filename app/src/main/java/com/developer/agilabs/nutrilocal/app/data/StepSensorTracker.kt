@@ -1,4 +1,4 @@
-package com.nutrilocal.app.data
+package com.developer.agilabs.nutrilocal.app.data
 
 import android.Manifest
 import android.content.Context

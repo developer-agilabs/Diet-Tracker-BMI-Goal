@@ -60,7 +60,7 @@ No `INTERNET`, `ACCESS_NETWORK_STATE`, `LOCATION`, `CAMERA`, or external storage
 ├── app/
 │   └── src/main/
 │       ├── assets/food_database.db        # Pre-bundled offline food DB (5.64 MB, FTS4 indexed)
-│       ├── java/com/nutrilocal/app/
+│       ├── java/com/developer/agilabs/nutrilocal/app/
 │       │   ├── data/                      # FoodDatabaseHelper, UserDatabaseHelper, StepSensorTracker, DietRepository
 │       │   ├── domain/                    # HealthCalculator (BMR/TDEE/BMI/MET/RDA)
 │       │   ├── model/                     # Immutable domain models

@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.nutrilocal.app"
+    namespace = "com.developer.agilabs.nutrilocal.app"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.nutrilocal.app"
+        applicationId = "com.developer.agilabs.nutrilocal.app"
         minSdk = 26
         targetSdk = 37
         versionCode = 1
